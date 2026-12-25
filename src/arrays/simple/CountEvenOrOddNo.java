@@ -10,7 +10,8 @@ public class CountEvenOrOddNo {
         for(int val: numbers){
             if(val%2==0){
                 even+=1;
-            }else{
+            }
+            else{
                 odd+=1;
             }
         }
